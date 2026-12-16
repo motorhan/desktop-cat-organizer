@@ -1,4 +1,4 @@
-# Pati — Masaüstü Kedisi ve Hızlı Düzenleyici
+# Desktop Cat Organizer (Pati) — Masaüstü Kedisi ve Hızlı Düzenleyici
 
 Windows görev çubuğunun üstünde huzurla uyuyan, tıkladığınızda (veya `Ctrl+Alt+P` ile) uyanıp masaüstünüzü ve indirilenlerinizi kategorilere ayırarak düzenleyen, ekran görüntüsü alma, pencere dizme ve hızlı sistem eylemleri sunan hafif bir **Electron** masaüstü asistanı.
 
@@ -61,8 +61,8 @@ Windows görev çubuğunun üstünde huzurla uyuyan, tıkladığınızda (veya `
 
 ```bash
 # 1. Depoyu klonlayın
-git clone https://github.com/motorhan/pati.git
-cd pati
+git clone https://github.com/motorhan/desktop-cat-organizer.git
+cd desktop-cat-organizer
 
 # 2. Bağımlılıkları yükleyin
 npm install
