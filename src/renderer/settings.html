@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Pati — Ayarlar</title>
+<link rel="stylesheet" href="settings.css">
+</head>
+<body>
+<header>
+  <h1>🐾 Pati — Ayarlar</h1>
+  <p class="sub">Kediye tıklayınca hangi klasörlerin toplanacağını ve dosyaların nereye gideceğini seç. Klasörlere hiç dokunulmaz, yalnızca dosyalar ve kısayollar taşınır.</p>
+</header>
+
+<main>
+  <section>
+    <h2>Toplanacak klasörler</h2>
+    <ul id="sources" class="list"></ul>
+    <button id="addSource" type="button">+ Klasör ekle</button>
+  </section>
+
+  <section>
+    <h2>Kategoriler</h2>
+    <p class="hint">Uzantıları virgülle ayır. “Diğer” kategorisinde <code>*</code> listede olmayan her dosya demektir; varsayılan olarak kapalıdır.</p>
+    <div id="cats"></div>
+    <button id="addCat" type="button">+ Kategori ekle</button>
+  </section>
+
+  <section>
+    <h2>Dokunulmayacak dosyalar</h2>
+    <p class="hint">Her satıra bir dosya adı yaz (ör. <code>Bu dosya kalsın.txt</code>).</p>
+    <textarea id="exclude" rows="4" spellcheck="false"></textarea>
+  </section>
+
+  <section>
+    <label class="check"><input type="checkbox" id="openAtLogin"> Windows açılınca Pati'yi başlat</label>
+  </section>
+
+  <section>
+    <h2>Önizleme</h2>
+    <p class="hint">Kaydedilmiş ayarlara göre şu an kediye tıklarsan taşınacak dosyalar:</p>
+    <button id="preview" type="button">Önizlemeyi göster</button>
+    <ul id="previewList" class="list small"></ul>
+  </section>
+</main>
+
+<footer>
+  <span id="status" role="status"></span>
+  <button id="reset" type="button" class="ghost">Varsayılanlara dön</button>
+  <button id="save" type="button" class="primary">Kaydet</button>
+</footer>
+<script src="settings.js"></script>
+</body>
+</html>

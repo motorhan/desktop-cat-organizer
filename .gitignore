@@ -1,0 +1,9 @@
+node_modules/
+dist/
+app/
+repo.bundle
+*.zip
+*.exe
+*.log
+.DS_Store
+Thumbs.db

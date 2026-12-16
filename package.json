@@ -1,0 +1,15 @@
+{
+  "name": "pati",
+  "productName": "Pati",
+  "version": "1.1.0",
+  "description": "Görev çubuğunun üstünde uyuyan, tıklayınca masaüstünü toplayan kedi",
+  "main": "src/main.js",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "45.4.1"
+  }
+}

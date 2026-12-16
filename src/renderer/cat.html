@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Pati</title>
+<link rel="stylesheet" href="cat.css">
+</head>
+<body class="sleep">
+  <div id="bubble" class="hidden" role="status" aria-live="polite"><span id="bubbleText"></span></div>
+
+  <svg id="stage" viewBox="0 0 260 190" width="260" height="190" aria-label="Uyuyan kedi">
+    <g id="zzz">
+      <text class="z z1" x="214" y="120">z</text>
+      <text class="z z2" x="226" y="106">z</text>
+      <text class="z z3" x="240" y="90">Z</text>
+    </g>
+
+    <g id="sparkles">
+      <circle class="sp sp1" cx="70" cy="178" r="3"/>
+      <circle class="sp sp2" cx="90" cy="184" r="2.5"/>
+      <circle class="sp sp3" cx="60" cy="170" r="2"/>
+      <path class="sp sp4" d="M48 176 l3 -7 l3 7 l-3 7 z"/>
+    </g>
+
+    <g id="cat" transform="translate(80,103)">
+      <g id="catInner">
+        <!-- arka bacak -->
+        <ellipse cx="36" cy="70" rx="15" ry="9" class="fur line"/>
+        <!-- gövde -->
+        <g id="body">
+          <ellipse cx="72" cy="58" rx="56" ry="22" class="fur line"/>
+          <ellipse cx="82" cy="68" rx="36" ry="8" class="cream"/>
+          <path d="M46 38 q5 8 0 15 M60 36 q5 8 0 15 M74 36 q5 8 0 15 M88 38 q5 7 0 13" class="stripe"/>
+        </g>
+        <!-- kuyruk -->
+        <g id="tail">
+          <path d="M22 66 C 4 70, 2 84, 26 80 C 48 77, 70 80, 92 79" class="tail"/>
+          <path d="M22 66 C 4 70, 2 84, 26 80 C 48 77, 70 80, 92 79" class="tailtip"/>
+        </g>
+        <!-- ön patiler -->
+        <ellipse cx="110" cy="76" rx="11" ry="5" class="cream line"/>
+        <ellipse cx="128" cy="77" rx="10" ry="5" class="cream line"/>
+        <!-- kafa -->
+        <g id="head">
+          <polygon points="109,42 111,17 127,33" class="fur line"/>
+          <polygon points="131,33 147,17 150,42" class="fur line"/>
+          <polygon points="113,37 114,24 122,32" class="pink"/>
+          <polygon points="137,32 145,24 146,37" class="pink"/>
+          <ellipse cx="129" cy="50" rx="23" ry="19" class="fur line"/>
+          <path d="M123 33 l1.5 7 M129 32 v8 M135 33 l-1.5 7" class="stripe thin"/>
+          <ellipse cx="129" cy="58" rx="10" ry="6" class="cream"/>
+          <g id="eyesClosed">
+            <path d="M115 48 q4.5 4 9 0 M134 48 q4.5 4 9 0" class="lid"/>
+          </g>
+          <g id="eyesOpen">
+            <ellipse cx="119.5" cy="47" rx="4.2" ry="5.2" class="iris"/>
+            <ellipse cx="138.5" cy="47" rx="4.2" ry="5.2" class="iris"/>
+            <ellipse cx="119.5" cy="47.5" rx="1.6" ry="4" class="pupil"/>
+            <ellipse cx="138.5" cy="47.5" rx="1.6" ry="4" class="pupil"/>
+            <circle cx="121" cy="45" r="1.1" class="glint"/>
+            <circle cx="140" cy="45" r="1.1" class="glint"/>
+          </g>
+          <path d="M126 55 h6 l-3 3.2 z" class="nose"/>
+          <path d="M129 58.2 q-2.5 3.8 -6 2 M129 58.2 q2.5 3.8 6 2" class="mouth"/>
+          <path d="M115 56 L97 53 M115 59.5 L97 61 M143 56 L161 53 M143 59.5 L161 61" class="whisker"/>
+        </g>
+      </g>
+    </g>
+    <!-- tıklama/sürükleme alanı -->
+    <rect id="catHit" x="78" y="117" width="170" height="66" rx="20"/>
+  </svg>
+  <script src="cat.js"></script>
+</body>
+</html>

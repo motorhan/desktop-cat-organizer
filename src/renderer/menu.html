@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Pati — Ne yapmak istiyorsun?</title>
+<link rel="stylesheet" href="menu.css">
+</head>
+<body>
+<div id="panel" role="dialog" aria-labelledby="title">
+  <header>
+    <svg class="face" viewBox="0 0 64 64" aria-hidden="true">
+      <polygon points="8,30 10,4 28,18" class="fur"/>
+      <polygon points="36,18 54,4 56,30" class="fur"/>
+      <ellipse cx="32" cy="38" rx="26" ry="22" class="fur"/>
+      <ellipse cx="32" cy="47" rx="11" ry="7" class="cream"/>
+      <ellipse cx="22" cy="35" rx="3.5" ry="4.5" class="eye"/>
+      <ellipse cx="42" cy="35" rx="3.5" ry="4.5" class="eye"/>
+      <path d="M28 43 h8 l-4 4 z" class="nose"/>
+    </svg>
+    <div>
+      <h1 id="title">Mıyav? Ne yapmak istiyorsun?</h1>
+      <p class="sub">Bir şey seç ya da numarasına bas · Esc kapatır</p>
+    </div>
+  </header>
+
+  <div id="grid">
+    <button class="tile g-tidy" data-id="tidyDesktop"><span class="ic">🧹</span><span class="t">Masaüstünü topla</span><span class="s">Dosyaları klasörlere ayır</span></button>
+    <button class="tile g-tidy" data-id="tidyDownloads"><span class="ic">📥</span><span class="t">İndirilenleri topla</span><span class="s">Kendi içinde klasörle</span></button>
+
+    <button class="tile g-shot" data-id="shotFull"><span class="ic">📸</span><span class="t">Ekran görüntüsü</span><span class="s">Kaydet + panoya</span></button>
+    <button class="tile g-shot" data-id="shotArea"><span class="ic">✂️</span><span class="t">Alan seçerek çek</span><span class="s">Bir bölgeyi yakala</span></button>
+
+    <div class="tile g-tab split" data-id="closeTabs">
+      <button class="main" data-id="closeTabs" data-n="1"><span class="ic">🗂️</span><span class="t">Sekmeyi kapat</span><span class="s">Öndeki tarayıcıda</span></button>
+      <span class="chips">
+        <button class="chip" data-id="closeTabs" data-n="3" title="Son 3 sekmeyi kapat">3</button>
+        <button class="chip" data-id="closeTabs" data-n="5" title="Son 5 sekmeyi kapat">5</button>
+      </span>
+    </div>
+    <button class="tile g-tab" data-id="reopenTab"><span class="ic">↩️</span><span class="t">Sekmeyi geri aç</span><span class="s">Son kapatılanı aç</span></button>
+
+    <button class="tile g-win" data-id="tile"><span class="ic">🪟</span><span class="t">Pencereleri diz</span><span class="s">Yan yana, ızgara</span></button>
+    <button class="tile g-win" data-id="toggleDesktop"><span class="ic">🏞️</span><span class="t">Masaüstünü göster</span><span class="s">Pencereleri indir/geri</span></button>
+
+    <button class="tile g-sys" data-id="mute"><span class="ic">🔇</span><span class="t">Sesi kapat / aç</span><span class="s">Sessize al</span></button>
+    <button class="tile g-sys" data-id="lock"><span class="ic">🔒</span><span class="t">Ekranı kilitle</span><span class="s">Kalkıyorum, bekle</span></button>
+
+    <button class="tile g-danger" data-id="emptyRecycle" data-confirm="1"><span class="ic">🗑️</span><span class="t">Çöpü boşalt</span><span class="s">Geri dönüşüm kutusu</span></button>
+    <button class="tile g-tidy" data-id="undo"><span class="ic">⏪</span><span class="t">Toplamayı geri al</span><span class="s">Dosyalar eski yerine</span></button>
+  </div>
+
+  <footer>
+    <button class="link" data-id="settings">⚙️ Ayarlar</button>
+    <span class="spacer"></span>
+    <button class="link" data-id="sleep">😴 Uyu</button>
+  </footer>
+</div>
+<script src="menu.js"></script>
+</body>
+</html>
